@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sælg din parfume | ScentSpace</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site_header">
+    <h1 class="header_logo"><a href="index.html">ScentSpace</a></h1>
+    <nav class="header_nav">
+      <a href="index.html" class="header_btn">Forside</a>
+      <a href="productlist.html" class="header_btn">Katalog</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="sell_main">
+    <section class="sell_section">
+      <h2>Sælg din parfume</h2>
+      <p>Udfyld oplysningerne nedenfor for at oprette din annonce.</p>
+
+      <form id="sell-form" class="sell_form">
+        <label for="name">Navn på parfume</label>
+        <input id="name" name="name" type="text" placeholder="Fx Chanel No. 5" required />
+
+        <label for="brand">Brand</label>
+        <input id="brand" name="brand" type="text" placeholder="Fx Chanel" />
+
+        <label for="description">Beskrivelse</label>
+        <textarea id="description" name="description" rows="4" placeholder="Kort beskrivelse..."></textarea>
+
+        <label for="price">Pris (DKK)</label>
+        <input id="price" name="price" type="number" placeholder="Fx 400" />
+
+        <label for="image">Upload billede</label>
+        <input id="image" name="image" type="file" accept="image/*" />
+
+        <div class="sell_btns">
+          <button type="submit" class="header_btn">Opret annonce</button>
+          <a href="index.html" class="header_btn cancel_btn">Annuller</a>
+        </div>
+      </form>
+
+      <p id="sell-status"></p>
+    </section>
+  </main>
+
+  <script src="kontakt.js"></script>
+</body>
+</html>
